@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="15" fill="#0B1120"/>
+  <rect x="1" y="1" width="62" height="62" rx="14" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  
+  <defs>
+    <linearGradient id="gearGrad" x1="9.0" y1="9.0" x2="55.0" y2="55.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="xOrange" x1="25.8" y1="25.8" x2="38.2" y2="38.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+  </defs>
+  <!-- Precision 8-Tooth Industrial Gear -->
+  <path d="M 25.17 15.52 L 27.75 14.68 L 28.32 9.27 L 35.68 9.27 L 36.25 14.68 L 38.83 15.52 L 41.24 16.74 L 45.47 13.32 L 50.68 18.53 L 47.26 22.76 L 48.48 25.17 L 49.32 27.75 L 54.73 28.32 L 54.73 35.68 L 49.32 36.25 L 48.48 38.83 L 47.26 41.24 L 50.68 45.47 L 45.47 50.68 L 41.24 47.26 L 38.83 48.48 L 36.25 49.32 L 35.68 54.73 L 28.32 54.73 L 27.75 49.32 L 25.17 48.48 L 22.76 47.26 L 18.53 50.68 L 13.32 45.47 L 16.74 41.24 L 15.52 38.83 L 14.68 36.25 L 9.27 35.68 L 9.27 28.32 L 14.68 27.75 L 15.52 25.17 L 16.74 22.76 L 13.32 18.53 L 18.53 13.32 L 22.76 16.74 Z" fill="url(#gearGrad)" stroke="#7DD3FC" stroke-width="0.88" stroke-linejoin="round"/>
+  <!-- Machined Inner Bore Ring -->
+  <circle cx="32.0" cy="32.0" r="13.92" fill="#0B1120"/>
+  <circle cx="32.0" cy="32.0" r="11.96" fill="#0F172A" stroke="#334155" stroke-width="1.08"/>
+  <!-- Subtle Packaging Box Corner Brackets inside Hub -->
+  <path d="M 23.96 28.47 V 23.96 H 28.47" stroke="#475569" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 40.04 35.53 V 40.04 H 35.53" stroke="#475569" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Dynamic Crossed X Strapping / Drive Core -->
+  <path d="M 25.83 25.83 L 38.17 38.17" stroke="url(#xOrange)" stroke-width="3.72" stroke-linecap="round"/>
+  <path d="M 38.17 25.83 L 25.83 38.17" stroke="#F97316" stroke-width="3.72" stroke-linecap="round"/>
+  <!-- Precision Center Shaft Pin -->
+  <circle cx="32.0" cy="32.0" r="2.25" fill="#F8FAFC" stroke="#0B1120" stroke-width="0.98"/>
+
+</svg>

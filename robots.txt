@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://supergaryxu.github.io/xpackline-preview/sitemap.xml
+Sitemap: https://www.xpackline.com/sitemap.xml
